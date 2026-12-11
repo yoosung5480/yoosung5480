@@ -1,6 +1,62 @@
-<h1 align="center">정유성 · AI Engineer</h1>
-<p align="center">PyTorch로 모델을 학습하고, LangGraph와 FastAPI로 LLM 서비스를 개발합니다.</p>
-<p align="center"><a href="https://yoosung5480.github.io/portfolio/">포트폴리오</a></p>
+<h1 align="center">Yoosung (정유성) · AI &amp; Machine Learning Engineer</h1>
+<p align="center">Computer Science &amp; Engineering · Pusan National University · Busan, South Korea</p>
+<p align="center"><strong><a href="https://yoosung5480.github.io/portfolio/">View my portfolio</a></strong> &nbsp;·&nbsp; <a href="mailto:yoosung0714@gmail.com">yoosung0714@gmail.com</a></p>
+
+[Experience](#experience-and-research) · [Awards](#awards-and-competition-results) · [Projects](#selected-projects) · [Education](#education-and-activities)
+
+## About Me
+
+**English**
+
+I'm an early-career AI and machine learning engineer. During an internship at BDO Sunghyun, I worked with accountants to turn the way they cross-checked scanned documents into a LangChain workflow. Their completed spreadsheets became my reference for finding missed matches and incorrect amounts.
+
+As an undergraduate researcher and a deepfake detection competitor, I reproduced training methods from published papers in PyTorch and adapted models with open weights. My work on ML experiment automation and retrieval-based applications earned awards in national and university competitions.
+
+I use coding agents, but I design the system and decide what each module owns. I give an agent one module to change, review the result against the design, and test the code that depends on it before moving on.
+
+**한국어**
+
+현업의 문제를 AI로 풀어 온 신입 AI·머신러닝 엔지니어입니다. 성현회계법인 인턴십에서는 회계사와 함께 스캔 문서를 대조하는 과정을 살펴보고 LangChain으로 자동화했습니다. 회계사가 작성한 엑셀을 기준으로 어떤 항목을 놓쳤는지, 어떤 금액을 잘못 연결했는지 확인하며 시스템을 개선했습니다.
+
+학부연구생 활동과 딥페이크 탐지 대회에서는 논문에 나온 학습 방법을 PyTorch로 재현하고 공개 가중치 모델을 과제에 맞게 학습했습니다. ML 실험 자동화와 검색 기반 서비스로 전국 대회와 교내 경진대회에서 수상했습니다.
+
+코딩 에이전트를 쓸 때도 시스템 구조와 모듈별 책임은 직접 설계합니다. 한 번에 수정할 범위를 한 모듈로 정하고, 변경 사항이 설계 의도에 맞는지, 그 모듈을 사용하는 다른 코드에 어떤 영향을 주는지 단계별로 검증합니다.
+
+## Experience and Research
+
+| Period | Role | Work |
+| --- | --- | --- |
+| Jul–Aug 2026 · 2 weeks | AI Engineering Intern, BDO Sunghyun LLC | Worked with accountants to map their collateral review process. Built and delivered a web tool that reconciles three kinds of scanned records and produces their Excel workbook. |
+| Jun 2024–Sep 2026 | Undergraduate Researcher, Visual Intelligence and Perception Lab, Pusan National University | Trained object detectors for underwater footage from Dokdo. After finding missing bounding-box labels, I trained a shared YOLO backbone on segmentation data. Across five fish species, mAP@0.5 rose from **0.902 to 0.911**. I also built the inference pipeline for videos ranging from 30 seconds to an hour. |
+
+## Awards and Competition Results
+
+| Date | Competition | Result |
+| --- | --- | --- |
+| Jul 2026 | Pusan National University Deep Learning PBL · UnderTone | Excellence Award |
+| 2026 | Hecto AI Challenge · Deepfake Detection | **6th in the in-person final** · 458 teams entered |
+| Dec 2025 | Open Source Software Developer Competition, AI Division · AutoFineTuner | Bronze Award |
+| Nov 2025 | Pusan National University Capstone Design Competition | Bronze Award |
+| Aug 2025 | Republic of Korea Hackathon | National finalist |
+| Jul 2025 | 10th Busan AI & Software Convergence Hackathon · SpeakNote | Top Excellence Award, General Division |
+| May 2025 | Upstage × Pusan National University Document Challenge | Top Excellence Award |
+
+## Education and Activities
+
+- **Computer Science and Engineering, Pusan National University** · Mar 2023–Feb 2027 (expected graduation).
+- **NVIDIA Deep Learning Project-Based Learning Program** · 135 hours, Jun–Jul 2026.
+- **English** · OPIc Intermediate High (IH), Sep 2026.
+- **PNU Software Study Group** · Led a team analyzing potential sites for a children's café in Gwangjin-gu. [Team repository](https://github.com/2025-PNU-SW-StudyGroup/PNUSW-14)
+- **ERIP, Current Affairs and Economics Research Club** · Led group discussions on economics and policy, Mar 2025–Sep 2026.
+- **PNU College of Information and BioMedical Engineering Student Council** · Helped plan and run student events, Mar 2024–Feb 2025.
+
+<details>
+<summary>Earlier education and service</summary>
+
+- Geological Sciences, Pusan National University · Mar 2019–Jun 2020. Left the program before entering Computer Science and Engineering.
+- Republic of Korea Air Force · Completed military service as a sergeant, Jun 2020–Mar 2022.
+
+</details>
 
 ## Tech Stack
 
@@ -18,29 +74,33 @@
 
 ## Skills
 
-- **모델 학습과 서빙** — LoRA로 비전 모델을 파인튜닝하고 DDP로 여러 GPU에서 학습합니다. LLM 추론 서버에는 vLLM을 사용합니다.
-- **문서 검색과 RAG** — BM25로 키워드를 검색하고, FAISS로 임베딩을 검색합니다. 강의 자료에서 답을 찾기 어려울 때는 웹 검색으로 이어지도록 구성했습니다.
-- **LLM 평가** — 직접 만든 정답 데이터로 생성 결과를 검증합니다. 임베딩 유사도와 양방향 NLI로 정보 누락을 확인하고, LLM-as-a-Judge로 답변 후보를 비교합니다.
-- **실험 자동화** — LangChain과 LangGraph로 학습 코드 실행, 결과 기록, 오류 수정, 재실행을 연결합니다.
+- **Model training and serving** — Fine-tune vision models with LoRA, train across GPUs with PyTorch DDP, and serve LLMs with vLLM.
+- **Retrieval** — Build BM25 keyword search and FAISS embedding search. For lecture annotation, I added a web-search fallback when the slides did not cover what the lecturer said.
+- **LLM evaluation** — Build reference datasets, compare embedding similarity with bidirectional natural language inference (NLI), and use LLM judges to rank answers. I check whether a scoring method catches missing facts before using it to compare models.
+- **Experiment automation** — Connect code generation, training, error recovery, and evaluation with LangChain and LangGraph. Save run state so a failed step can resume.
 
-## 대표 프로젝트
+## Selected Projects
 
-### [성현회계법인 · 담보물 배분표 자동화](https://github.com/yoosung5480/collateral-agent)
+### Collateral allocation workbook · BDO Sunghyun
 
-2주 인턴십 동안 회계사가 쓰던 등기부등본, 저당목록, 감정평가서를 대조해 담보물 배분표를 만드는 프로그램을 개발했습니다. 등기부에서 말소된 권리를 걸러내고, 저당목록에 적힌 기계를 감정평가서에서 찾아 평가액을 연결했습니다. 샘플 한 건에서 엑셀을 완성하기까지 268초가 걸렸습니다.
+I designed and built a tool that reads scanned property registers, mortgage schedules, and appraisal reports. It excludes cancelled liens, matches machinery across documents, and carries appraised values into Excel. Accountants can inspect the output and ask questions about the underlying records. **One benchmark case took 268 seconds** from input to workbook. [Code](https://github.com/yoosung5480/collateral-agent) · [Case study](https://yoosung5480.github.io/portfolio/#/sunghyun-accounting)
 
-### [HAI · 딥페이크 탐지](https://github.com/yoosung5480/HAI_deepfake_detect)
+### HAI Deepfake Detection
 
-학습 데이터 구성부터 모델 훈련, 대회 제출용 추론 코드까지 혼자 맡았습니다. 학습 중 일부 배치에서 실제 사진이 한 장도 뽑히지 않아 손실을 계산할 수 없는 문제를 찾아 데이터로더를 수정했습니다. 오프라인 본선에서 6위를 기록했습니다.
+I built the training dataset, trained the detector, and packaged inference in Docker for the organizers to reproduce. Some training batches contained no real images, making the alignment loss impossible to compute. I fixed the data loader so the loss received both classes. The model scored **0.94073 on the private leaderboard**. I placed **6th in the in-person final**. [Code](https://github.com/yoosung5480/HAI_deepfake_detect) · [Case study](https://yoosung5480.github.io/portfolio/#/hai)
 
-### [AutoFineTuner](https://github.com/yoosung5480/AutoFineTuner)
+### AutoFineTuner
 
-모델 학습 코드를 작성하고 실행 결과를 읽어 다음 실험을 정하는 도구입니다. 실패한 단계의 코드와 오류 기록을 남겨 그 단계부터 다시 실행하게 만들었습니다. Kaggle Titanic에서 첫 실행 점수 0.72727을 반복 실험으로 0.78947까지 올렸고, 2025 오픈소스 개발자대회에서 동상을 받았습니다.
+I built a LangGraph tool that writes training code, runs it, and uses the results to choose the next experiment. It saves code, errors, and run state so it can recover at the failed step. On Kaggle Titanic, it improved from **0.72727 on the first run to 0.78947**, compared with **0.77990** from my manual tuning. It completed 30 consecutive experiments with GPT-4.1. [Code](https://github.com/yoosung5480/AutoFineTuner) · [Case study](https://yoosung5480.github.io/portfolio/#/open-source)
 
-### [UnderTone](https://github.com/yoosung5480/undertone)
+### UnderTone
 
-지난 대화에서 상대가 했던 말을 찾아 답장을 추천하는 팀 프로젝트입니다. 추천 문장이 정답과 비슷하게 들려도 중요한 사실을 빠뜨리는 경우가 있어, 평가용 대화 6건에서 확인할 항목 12개를 정리했습니다. 두 문장이 서로의 내용을 뒷받침하는지 양방향으로 검사해 정보 누락을 확인했습니다.
+I led a three-person team building a reply assistant that retrieves relevant details from earlier conversations. I designed the retrieval, generation, and verification stages and built an evaluation set from six conversations. In a test of the scoring method, bidirectional NLI ranked the expected candidate first on **12 of 12 evaluation items**. It distinguished replies that omitted a key fact even when their wording resembled the reference. [Code](https://github.com/yoosung5480/undertone) · [Case study](https://yoosung5480.github.io/portfolio/#/undertone)
 
-### [SpeakNote](https://github.com/2025-Speacknote/speak_note)
+### SpeakNote
 
-강의를 들으며 교수님의 설명을 해당 슬라이드의 주석으로 볼 수 있는 서비스입니다. 3인 팀에서 강의 자료 검색과 FastAPI 서버를 맡았습니다. 후속 실험에서 외부 API 호출을 비동기로 바꿔, 1초 간격으로 보낸 요청 10건이 모두 끝나는 시간을 105.72초에서 17.71초로 줄였습니다.
+In a three-person team, I built the retrieval system and FastAPI backend for a service that adds a lecturer's spoken explanations to the relevant PDF slide. In a follow-up benchmark, I sent **10 requests one second apart**. Switching the external API calls to asynchronous execution cut the total time for all ten to finish from **105.72 to 17.71 seconds**. [Team repository](https://github.com/2025-Speacknote/speak_note) · [Case study](https://yoosung5480.github.io/portfolio/#/speaknote)
+
+## Contact
+
+For AI/ML engineering roles, research collaborations, or questions about these projects, email [yoosung0714@gmail.com](mailto:yoosung0714@gmail.com). Project walkthroughs and experiments are in [my portfolio](https://yoosung5480.github.io/portfolio/).
