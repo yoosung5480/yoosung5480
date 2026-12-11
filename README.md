@@ -6,15 +6,12 @@
 
 ## About Me
 
-**English**
-
 I'm an early-career AI and machine learning engineer. During an internship at BDO Sunghyun, I worked with accountants to turn the way they cross-checked scanned documents into a LangChain workflow. Their completed spreadsheets became my reference for finding missed matches and incorrect amounts.
 
 As an undergraduate researcher and a deepfake detection competitor, I reproduced training methods from published papers in PyTorch and adapted models with open weights. My work on ML experiment automation and retrieval-based applications earned awards in national and university competitions.
 
 I use coding agents, but I design the system and decide what each module owns. I give an agent one module to change, review the result against the design, and test the code that depends on it before moving on.
 
-**한국어**
 
 현업의 문제를 AI로 풀어 온 신입 AI·머신러닝 엔지니어입니다. 성현회계법인 인턴십에서는 회계사와 함께 스캔 문서를 대조하는 과정을 살펴보고 LangChain으로 자동화했습니다. 회계사가 작성한 엑셀을 기준으로 어떤 항목을 놓쳤는지, 어떤 금액을 잘못 연결했는지 확인하며 시스템을 개선했습니다.
 
