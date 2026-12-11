@@ -21,22 +21,22 @@ I use coding agents, but I design the system and decide what each module owns. I
 
 ## Experience and Research
 
-| Period | Role | Work |
+| 기간 | 프로젝트·역할 | 주요 내용 |
 | --- | --- | --- |
-| Jul–Aug 2026 · 2 weeks | AI Engineering Intern, BDO Sunghyun LLC | Worked with accountants to map their collateral review process. Built and delivered a web tool that reconciles three kinds of scanned records and produces their Excel workbook. |
-| Jun 2024–Sep 2026 | Undergraduate Researcher, Visual Intelligence and Perception Lab, Pusan National University | Trained object detectors for underwater footage from Dokdo. After finding missing bounding-box labels, I trained a shared YOLO backbone on segmentation data. Across five fish species, mAP@0.5 rose from **0.902 to 0.911**. I also built the inference pipeline for videos ranging from 30 seconds to an hour. |
+| 2026.07.27 ~ 2026.08.07 | 성현회계법인 담보물 배분표 자동화 프로젝트 | 회계사와 함께 담보물 검토 절차를 정리했습니다. 등기부등본·저당목록·감정평가서 스캔본을 대조해 엑셀 배분표를 작성하는 웹 도구를 개발해 전달했습니다. |
+| 2024.06 ~ 2026.09 | 부산대학교 시각인공지능 연구실(VIPlab) 학부연구생 | 독도 수중 영상에서 어종을 탐지하는 모델을 학습했습니다. 일부 물고기에 바운딩 박스 라벨이 빠진 것을 확인하고, 분할 데이터로 YOLO의 공통 백본을 학습해 어류 5종의 mAP@0.5를 **0.902에서 0.911로** 높였습니다. 30초에서 1시간 길이의 영상을 처리하는 추론 파이프라인도 구현했습니다. |
 
 ## Awards and Competition Results
 
-| Date | Competition | Result |
+| 시기 | 대회 | 결과 |
 | --- | --- | --- |
-| Jul 2026 | Pusan National University Deep Learning PBL · UnderTone | Excellence Award |
-| 2026 | Hecto AI Challenge · Deepfake Detection | **6th in the in-person final** · 458 teams entered |
-| Dec 2025 | Open Source Software Developer Competition, AI Division · AutoFineTuner | Bronze Award |
-| Nov 2025 | Pusan National University Capstone Design Competition | Bronze Award |
-| Aug 2025 | Republic of Korea Hackathon | National finalist |
-| Jul 2025 | 10th Busan AI & Software Convergence Hackathon · SpeakNote | Top Excellence Award, General Division |
-| May 2025 | Upstage × Pusan National University Document Challenge | Top Excellence Award |
+| 2026년 7월 | 부산대학교 딥러닝 PBL 팀 프로젝트 · UnderTone | 우수상 |
+| 2026년 | 헥토 AI 챌린지 · 딥페이크 탐지 | **오프라인 본선 6위** · 총 458팀 참가 |
+| 2025년 12월 | 오픈소스 개발자대회 AI 부문 · AutoFineTuner | 동상 |
+| 2025년 11월 | 부산대학교 캡스톤디자인 경진대회 | 동상 |
+| 2025년 8월 | 대한민국 해커톤 | 전국 본선 진출 |
+| 2025년 7월 | 제10회 부산 AI·SW 융합 해커톤 · SpeakNote | 일반부 최우수상 |
+| 2025년 5월 | 업스테이지 × 부산대학교 문서 AI 챌린지(Document Challenge) | 최우수상 |
 
 ## Education and Activities
 
